@@ -1,8 +1,8 @@
 # Hi, I'm Erik Mendoza
 
-I'm a Computer Science student at California State University, Northridge, with an interest in mobile and full-stack development.
+I graduated from California State University, Northridge, with a Bachelors of Science in Computer Science, and I'm currently going for my Masters in Computer Science.
 
-I build cross-platform apps, backend APIs, and database-backed tools using React Native, Node.js, PostgreSQL, MongoDB, Firebase, AWS, and third-party APIs.
+I have an interest in mobile and full-stack development, as I build cross-platform apps, backend APIs, and database-backed tools using React Native, Node.js, PostgreSQL, MongoDB, Firebase, AWS, and third-party APIs.
 
 ## Main Projects
 
