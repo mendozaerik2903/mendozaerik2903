@@ -26,10 +26,10 @@ Team-built gamified financial savings app to allow users an interactive and fun 
 
 ## Technical Skills
 
-**Languages:** JavaScript, TypeScript, Python, Java
-**Frameworks:** React Native, Expo, Node.js, Express
-**Databases & Cloud:** PostgreSQL, MongoDB, Firebase, Firestore, AWS S3, AWS Rekognition
-**Tools & APIs:** Git, GitHub, Postman, Jira, Figma, Stripe API, Google Maps API, Anthropic Claude API, Resend API
+- **Languages:** JavaScript, TypeScript, Python, Java
+- **Frameworks:** React Native, Expo, Node.js, Express
+- **Databases & Cloud:** PostgreSQL, MongoDB, Firebase, Firestore, AWS S3, AWS Rekognition
+- **Tools & APIs:** Git, GitHub, Postman, Jira, Figma, Stripe API, Google Maps API, Anthropic Claude API, Resend API
 
 ## Contact
 
