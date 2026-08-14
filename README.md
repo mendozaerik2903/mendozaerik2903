@@ -18,9 +18,9 @@ Team-built clothing marketplace app where users can post, browse, and purchase c
 
 **Tech:** React Native, Expo, Node.js, MongoDB, Firebase, AWS S3, AWS Rekognition, Stripe
 
-### Saving Scout
-https://github.com/COMP-585/RN_Budget_Tracker
-Team-built gamified financial savings app to allow users an interactive and fun experience to track their savings and money goals with virtual pets.
+### Savings Scout
+[https://github.com/COMP-585/RN_Budget_Tracker
+](https://github.com/mendozaerik2903/Savings-Scout)Team-built gamified financial savings app to allow users an interactive and fun experience to track their savings and money goals with virtual pets.
 
 **Tech:** React Native, Expo, Firebase, Firestore, Zustand
 
